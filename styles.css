@@ -1,0 +1,114 @@
+:root{
+  --green:#234F34; --sage:#659474; --bg:#FBFAF6; --ink:#1A1A1A;
+  --line:#D7E3D6; --serif:Georgia,'Times New Roman',serif;
+  --sans:Inter,-apple-system,system-ui,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.7;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+h1,h2,h3,.brand{font-family:var(--serif);color:var(--green);font-weight:700;letter-spacing:-.01em}
+
+/* Header */
+.site-header{position:sticky;top:0;z-index:50;display:flex;align-items:center;justify-content:space-between;
+  padding:14px 28px;background:rgba(251,250,246,.92);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.brand-logo{height:30px;width:auto}
+.site-nav{display:flex;gap:22px}
+.site-nav a{color:var(--ink);text-decoration:none;font-size:14px;opacity:.8}
+.site-nav a:hover{opacity:1;color:var(--green)}
+.nav-toggle{display:none;background:none;border:1px solid var(--line);border-radius:6px;padding:8px 12px;font:inherit;color:var(--green)}
+
+/* Layout */
+main{max-width:880px;margin:0 auto;padding:0 24px}
+.section{padding:74px 0;border-bottom:1px solid var(--line);text-align:center}
+.label{font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--sage);font-weight:700;margin-bottom:14px}
+.section-title{font-size:30px;line-height:1.3;margin-bottom:26px}
+.provenance{font-size:13px;color:#5a6b5e;font-style:italic;margin-bottom:26px}
+
+/* Hero */
+.hero{padding:70px 0 44px;text-align:center}
+.hero-photo{width:150px;height:150px;border-radius:50%;object-fit:cover;border:1px solid var(--line);margin:0 auto 22px}
+.eyebrow{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--sage);font-weight:700;margin-bottom:16px}
+.hero-title{font-size:42px;line-height:1.2;margin-bottom:18px}
+.hero-sub{max-width:620px;margin:0 auto 14px;color:#3a463d}
+.hero-def{max-width:620px;margin:0 auto 26px;font-size:14px;color:#5a6b5e}
+.hero-cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.btn{display:inline-block;font-size:14px;font-weight:700;padding:13px 22px;border-radius:8px;text-decoration:none;cursor:pointer}
+.btn-primary{background:var(--green);color:#fff}
+.btn-ghost{background:transparent;color:var(--green);border:1px solid var(--green)}
+.philosophy-band{background:var(--green);color:#eef3ec;text-align:center;padding:40px 24px}
+.philosophy-band blockquote{max-width:760px;margin:0 auto 12px;font-family:var(--serif);font-style:italic;font-size:18px;line-height:1.6}
+.philosophy-band cite{font-size:13px;opacity:.8;font-style:normal}
+
+/* About */
+.about-body p{max-width:680px;margin:0 auto 14px;text-align:left}
+.skill-chips{list-style:none;display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:24px 0 16px}
+.skill-chips li{font-size:12.5px;background:#eef3ec;color:#2f6b46;border:1px solid var(--line);padding:6px 12px;border-radius:999px}
+.about-edu{font-size:13px;color:#5a6b5e}
+
+/* Philosophy */
+.principles{list-style:none;display:grid;gap:18px;text-align:left;max-width:720px;margin:0 auto}
+.principles li{background:#fff;border:1px solid var(--line);border-radius:12px;padding:22px 24px}
+.principles h3{font-size:18px;margin-bottom:8px}
+.principles p{font-size:14.5px;color:#3a463d;font-style:italic}
+
+/* Timeline */
+.timeline{list-style:none;text-align:left;max-width:720px;margin:0 auto}
+.tl-item{display:flex;gap:16px;padding:20px 0;border-top:1px solid var(--line)}
+.tl-item:first-child{border-top:0}
+.tl-logo{width:46px;height:46px;border-radius:8px;object-fit:contain;background:#fff;border:1px solid var(--line);flex:none}
+.tl-body h3{font-size:18px;margin-bottom:4px}
+.tl-meta{font-size:13px;color:#5a6b5e;margin-bottom:8px}
+.tl-body ul{margin:8px 0 0 18px;font-size:14px;color:#3a463d}
+.tl-body ul li{margin-bottom:4px}
+
+/* Credentials */
+.cred-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;text-align:left}
+.cred-card{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.cred-card>img{width:100%;height:160px;object-fit:cover;border-bottom:1px solid var(--line)}
+.cred-meta{padding:18px 20px}
+.cred-logo{width:34px;height:34px;object-fit:contain;margin-bottom:10px}
+.cred-card h3{font-size:16px;margin-bottom:6px}
+.cred-sub{font-size:12.5px;color:var(--sage);margin-bottom:10px}
+.cred-meta p:last-child{font-size:13px;color:#3a463d}
+.cred-other{font-size:13px;color:#5a6b5e;margin:20px 0}
+.award-card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:22px;max-width:560px;margin:0 auto;text-align:left}
+.award-card h3{font-size:17px;margin-bottom:6px}
+
+/* Insights */
+.post-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;text-align:left}
+.post-card{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;padding:0 0 18px}
+.post-card>img{width:100%;height:170px;object-fit:cover;margin-bottom:14px;border-bottom:1px solid var(--line)}
+.post-card h3{font-size:16px;padding:0 20px;margin:16px 0 8px}
+.post-card>img+h3{margin-top:0}
+.post-card p{font-size:14px;color:#3a463d;padding:0 20px;margin-bottom:8px}
+.post-tags{font-size:12px;color:var(--sage)}
+
+/* Recommendations */
+.rec-grid{display:grid;gap:18px;text-align:left;max-width:760px;margin:0 auto}
+.rec-card{background:#fff;border-left:3px solid var(--sage);border-radius:8px;padding:22px 24px}
+.rec-card p{font-size:14px;color:#3a463d;font-style:italic;margin-bottom:12px}
+.rec-card cite{font-size:13px;color:var(--green);font-style:normal;font-weight:600}
+
+/* Contact / Footer */
+#contact .contact-actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:22px}
+.site-footer{text-align:center;padding:46px 24px;color:#5a6b5e}
+.footer-logo{height:28px;width:auto;margin:0 auto 14px;opacity:.85}
+.site-footer p{font-size:13px;max-width:560px;margin:0 auto 6px}
+.copyright{font-size:12px;opacity:.7}
+
+/* Reveal animation */
+.reveal{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+
+/* Responsive */
+@media (max-width:760px){
+  .nav-toggle{display:block}
+  .site-nav{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;
+    background:var(--bg);border-bottom:1px solid var(--line)}
+  .site-nav.open{display:flex}
+  .site-nav a{padding:14px 24px;border-top:1px solid var(--line)}
+  .hero-title{font-size:30px}
+  .section-title{font-size:24px}
+  .cred-grid,.post-grid{grid-template-columns:1fr}
+}
