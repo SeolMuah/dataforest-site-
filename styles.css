@@ -56,6 +56,7 @@ main{max-width:880px;margin:0 auto;padding:0 24px}
 .timeline{list-style:none;text-align:left;max-width:720px;margin:0 auto}
 .tl-item{display:flex;gap:16px;padding:20px 0;border-top:1px solid var(--line)}
 .tl-item:first-child{border-top:0}
+.tl-rich{border-left:3px solid var(--green);padding-left:18px;border-radius:4px}
 .tl-logo{width:46px;height:46px;border-radius:8px;object-fit:contain;background:#fff;border:1px solid var(--line);flex:none}
 .tl-body h3{font-size:18px;margin-bottom:4px}
 .tl-meta{font-size:13px;color:#5a6b5e;margin-bottom:8px}
@@ -81,6 +82,7 @@ main{max-width:880px;margin:0 auto;padding:0 24px}
 .post-card>img{width:100%;height:170px;object-fit:cover;margin-bottom:14px;border-bottom:1px solid var(--line)}
 .post-card h3{font-size:16px;padding:0 20px;margin:16px 0 8px}
 .post-card>img+h3{margin-top:0}
+.post-card>h3:first-child{padding-top:20px}
 .post-card p{font-size:14px;color:#3a463d;padding:0 20px;margin-bottom:8px}
 .post-tags{font-size:12px;color:var(--sage)}
 
