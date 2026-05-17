@@ -13,8 +13,8 @@ for (const f of ['index.html', 'styles.css', 'main.js', 'logo.png']) {
 const html = existsSync('index.html') ? readFileSync('index.html', 'utf8') : '';
 const css  = existsSync('styles.css') ? readFileSync('styles.css', 'utf8') : '';
 
-// 2) 8개 섹션 id + header 존재
-for (const id of ['hero','about','philosophy','career','credentials','insights','recommendations','contact']) {
+// 2) 9개 섹션 id + header 존재
+for (const id of ['hero','about','philosophy','career','skills','credentials','featured','recommendations','contact']) {
   ok(html.includes(`id="${id}"`), `섹션 id 누락: ${id}`);
 }
 ok(/<header/i.test(html), 'header 누락');
@@ -45,7 +45,7 @@ ok(html.includes('데이터 사이언스 교육·강의 협업 브랜드'),
    'DataForest 정의 카피 누락');
 
 // 8) 자격 섹션: Kakao 가 credentials 영역에 자격으로 중복 표기되지 않음(간이 체크)
-const credBlock = (html.split('id="credentials"')[1] || '').split('id="insights"')[0];
+const credBlock = (html.split('id="credentials"')[1] || '').split('id="featured"')[0];
 ok(!/Kakao AI Ambassador/i.test(credBlock), 'credentials 섹션에 Kakao가 자격으로 표기됨(활동/경력에만 두어야 함)');
 
 if (fails.length) {
