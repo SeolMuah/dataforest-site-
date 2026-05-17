@@ -30,7 +30,7 @@ main{max-width:880px;margin:0 auto;padding:0 24px}
 .hero-photo{width:150px;height:150px;border-radius:50%;object-fit:cover;border:1px solid var(--line);margin:0 auto 22px}
 .eyebrow{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--sage);font-weight:700;margin-bottom:16px}
 .hero-title{font-size:42px;line-height:1.2;margin-bottom:18px;word-break:keep-all}
-.hero-sub{max-width:620px;margin:0 auto 14px;color:#3a463d}
+.hero-sub{margin:0 auto 14px;color:#3a463d;white-space:nowrap;font-size:14px}
 .hero-def{max-width:620px;margin:0 auto 26px;font-size:14px;color:#5a6b5e}
 .hero-cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
 .btn{display:inline-block;font-size:14px;font-weight:700;padding:13px 22px;border-radius:8px;text-decoration:none;cursor:pointer}
@@ -42,9 +42,8 @@ main{max-width:880px;margin:0 auto;padding:0 24px}
 
 /* About */
 .about-body p{max-width:680px;margin:0 auto 14px;text-align:left}
-.skill-chips{list-style:none;display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:24px 0 16px}
-.skill-chips li{font-size:12.5px;background:#eef3ec;color:#2f6b46;border:1px solid var(--line);padding:6px 12px;border-radius:999px}
-.about-edu{font-size:13px;color:#5a6b5e}
+.skill-chips{list-style:none;display:flex;flex-wrap:nowrap;gap:7px;justify-content:center;margin:24px 0 0}
+.skill-chips li{font-size:12px;background:#eef3ec;color:#2f6b46;border:1px solid var(--line);padding:6px 11px;border-radius:999px;white-space:nowrap}
 
 /* Philosophy */
 .principles{list-style:none;display:grid;gap:18px;text-align:left;max-width:720px;margin:0 auto}
@@ -114,4 +113,6 @@ main{max-width:880px;margin:0 auto;padding:0 24px}
   .hero-title{font-size:22px}
   .section-title{font-size:24px}
   .cred-grid,.post-grid{grid-template-columns:1fr}
+  .skill-chips{flex-wrap:wrap}
+  .hero-sub{white-space:normal;font-size:13px}
 }
