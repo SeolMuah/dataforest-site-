@@ -25,7 +25,7 @@ ok(!emoji.test(html), 'index.html 에 이모지가 존재함');
 ok(!emoji.test(css), 'styles.css 에 이모지가 존재함');
 
 // 4) "9년" 금지, "8년" 존재
-ok(!html.includes('9년'), 'index.html 에 "9년" 표기가 존재함(8년으로 통일)');
+ok(!/(?<!\d)9년/.test(html), 'index.html 에 경력 연차 "9년" 표기가 존재함(8년으로 통일; 연도 2019년 등은 허용)');
 ok(html.includes('8년'), '"8년" 표기가 보이지 않음');
 
 // 5) 로고 원본 불변(첫 커밋 해시 고정)
