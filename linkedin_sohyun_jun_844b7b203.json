@@ -1,0 +1,233 @@
+{
+  "source": {
+    "profile_url": "https://www.linkedin.com/in/sohyun-jun-844b7b203/",
+    "retrieved_from": "public web fetch snapshot",
+    "retrieved_at_utc": "2026-05-17T07:35:49Z"
+  },
+  "identity": {
+    "name": "Sohyun Jun",
+    "korean_name_in_request": "전소현",
+    "headline": "CEO, DataForest | Kakao AI Ambassador | Google Advanced Data Analytics Certified DS",
+    "location": "Gyeonggi, South Korea (KR)",
+    "connections": 500,
+    "followers": 1555
+  },
+  "about": {
+    "overview": [
+      "Kakao AI Ambassador (Expert Group, 2026)",
+      "Certified Google Advanced Data Analytics Professional (2026)",
+      "Certified DeepLearning.AI & AWS, Generative AI Specialist (2026)",
+      "Certified architecting custom AI agents with Microsoft 365 Copilot (2026)"
+    ],
+    "skills_summary": {
+      "languages": [
+        "Python (pySpark/Pandas/Numpy)",
+        "SQL",
+        "R"
+      ],
+      "db_tools": [
+        "Athena",
+        "BigQuery",
+        "Jupyter Notebook"
+      ],
+      "stat_tools": [
+        "R",
+        "QuickSight",
+        "Google Data Studio"
+      ]
+    },
+    "experience_summary": [
+      "Schema Design",
+      "Data Warehouse and Data Mart building",
+      "Data Clustering, PCA, behavior pattern analysis",
+      "Handling ad-hoc requests",
+      "Data Visualization",
+      "Service improvement through data"
+    ],
+    "total_experience_text": "7 years and 5 months"
+  },
+  "experience": [
+    {
+      "company": "Kakao Corp",
+      "role": "Kakao AI Ambassador (Expert)",
+      "period": {
+        "start": "2026-03",
+        "end": "present",
+        "duration_text": "1 month"
+      },
+      "employment_type_or_level": "Specialist",
+      "department": "Marketing",
+      "is_current": true,
+      "highlights": [
+        "Technical advisory on Kakao LLM and AI services",
+        "Closed beta testing and expert feedback on model performance/usability",
+        "Technical networking with internal AI teams"
+      ]
+    },
+    {
+      "company": "팀스파르타 (TeamSparta)",
+      "role": "Data Science Tutor",
+      "period": {
+        "start": "2024-02",
+        "end": "present",
+        "duration_text": "2 years and 1 month"
+      },
+      "employment_type_or_level": "Specialist",
+      "department": "Education",
+      "is_current": true
+    },
+    {
+      "company": "NCSOFT",
+      "roles": [
+        {
+          "title": "Senior Data Scientist",
+          "period": {
+            "start": "2020-12",
+            "end": "2023-12",
+            "duration_text": "3 years"
+          },
+          "department": "Research",
+          "level": "Senior"
+        },
+        {
+          "title": "Data Analyst",
+          "period": {
+            "start": "2020-12",
+            "end": "2023-12",
+            "duration_text": "3 years"
+          },
+          "location": "대한민국 경기도",
+          "department": "Research",
+          "level": "Specialist"
+        }
+      ]
+    },
+    {
+      "company": "넷마블컴퍼니",
+      "role": "Data Analyst",
+      "period": {
+        "start": "2019-05",
+        "end": "2019-11",
+        "duration_text": "6 months"
+      },
+      "location": "대한민국 서울",
+      "department": "Research",
+      "level": "Specialist"
+    },
+    {
+      "company": "(주)네오위즈",
+      "roles": [
+        {
+          "title": "Data Analyst",
+          "period": {
+            "start": "2017-07",
+            "end": "2019-04",
+            "duration_text": "1 year and 9 months"
+          },
+          "department": "Research",
+          "level": "Specialist"
+        },
+        {
+          "title": "Data Indicator Analyst",
+          "period": {
+            "start": "2017-07",
+            "end": "2019-04",
+            "duration_text": "1 year and 9 months"
+          },
+          "location": "대한민국 서울",
+          "department": "Research",
+          "level": "Specialist"
+        }
+      ]
+    }
+  ],
+  "education": [
+    {
+      "school": "강원대학교",
+      "degree": "Bachelor's degree",
+      "major": "Electronic Engineering",
+      "location": "South Korea"
+    }
+  ],
+  "licenses_and_certifications": [
+    {
+      "name": "Generative AI with LLMs",
+      "issuer": "DeepLearning.AI",
+      "issued": "2026-02",
+      "credential_url": "https://coursera.org/share/22e2247d8caaba811279f8152a6aae61?trk=public_profile_certification-title"
+    },
+    {
+      "name": "Google Advanced Data Analytics Professional Certificate",
+      "issuer": "Google",
+      "issued": "2026-02",
+      "credential_url": "https://coursera.org/account/accomplishments/professional-cert/certificate/UZVN6PUL4BQ5?trk=public_profile_certification-title"
+    },
+    {
+      "name": "Reimagine everyday business processes with agents",
+      "issuer": "Microsoft",
+      "issued": "2026-02"
+    }
+  ],
+  "honors_and_awards": [
+    {
+      "title": "Best Tutor Award (2025)",
+      "issuer": "Team Sparta",
+      "issued": "2025-05",
+      "description": "Recognized for exceptional mentorship and measurable learner growth in data analytics education."
+    }
+  ],
+  "recommendations": [
+    {
+      "author": "soowan K.",
+      "text": "Sohyun actively uses SQL and Python, delivers reliable analysis, handles complex SQL and Python-based processing/visualization, and contributes proactively to team outcomes."
+    },
+    {
+      "author": "Hyun Ho Jung",
+      "text": "Recommended for data analyst roles; recognized for long-term analytics experience and extracting business insights from large-scale data."
+    }
+  ],
+  "activity": [
+    {
+      "url": "https://kr.www.linkedin.com/posts/sohyun-jun-844b7b203_카카오-ai-앰버서더-밋업에-다녀왔습니다-지난-금요일-저의-첫-activity-7439950662748155904-cWhl",
+      "type": "shared post",
+      "summary": "카카오 AI 앰버서더 밋업 참석 소감, kanana-v/a/o 모델 세션 후기, 한국어 특화 모델 인상 및 개인 프로토타이핑 경험 공유."
+    },
+    {
+      "url": "https://kr.www.linkedin.com/posts/sohyun-jun-844b7b203_googledataanalytics-datascience-activity-7427318749340372993-7W17",
+      "type": "shared post",
+      "summary": "Google Advanced Data Analytics 과정 수료 후기 및 PACE 프레임워크 기반 학습 인사이트 3가지 공유."
+    },
+    {
+      "url": "https://kr.www.linkedin.com/posts/sohyun-jun-844b7b203_chatgpt-for-kakao를-사용하며-ai는-이제-도구보다-activity-7423956802322604032-vl2u",
+      "type": "shared post",
+      "summary": "ChatGPT for Kakao 사용 소감: AI를 업무 파트너로 바라보는 관점."
+    }
+  ],
+  "skills": [
+    "data analytics",
+    "data analyst",
+    "analytical insights",
+    "technical skills",
+    "brand ambassador",
+    "database",
+    "ai services",
+    "data science",
+    "schema design",
+    "microsoft 365 copilot",
+    "r (programming language)",
+    "sql",
+    "llm",
+    "jupyter notebook",
+    "google data studio",
+    "custom ai agents",
+    "data visualization",
+    "ai agents",
+    "model performance",
+    "aws",
+    "python"
+  ],
+  "notes": [
+    "Some company-size/revenue snippets shown in public mirrors can be auto-generated and may not be official company self-descriptions.",
+    "Private/non-public profile sections (if any) are not included."
+  ]
+}
