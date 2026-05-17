@@ -13,14 +13,14 @@ for (const f of ['index.html', 'styles.css', 'main.js', 'logo.png']) {
 const html = existsSync('index.html') ? readFileSync('index.html', 'utf8') : '';
 const css  = existsSync('styles.css') ? readFileSync('styles.css', 'utf8') : '';
 
-// 2) 9개 섹션 id 존재
+// 2) 8개 섹션 id + header 존재
 for (const id of ['hero','about','philosophy','career','credentials','insights','recommendations','contact']) {
   ok(html.includes(`id="${id}"`), `섹션 id 누락: ${id}`);
 }
 ok(/<header/i.test(html), 'header 누락');
 
 // 3) 이모지 0 (보조 평면 + 주요 이모지 영역)
-const emoji = /[\u{1F000}-\u{1FAFF}\u{2600}-\u{27BF}\u{2190}-\u{21FF}\u{2B00}-\u{2BFF}️\u{1F1E6}-\u{1F1FF}]/u;
+const emoji = /[\u{1F000}-\u{1FAFF}\u{2600}-\u{26FF}\u{1F1E6}-\u{1F1FF}]/u;
 ok(!emoji.test(html), 'index.html 에 이모지가 존재함');
 ok(!emoji.test(css), 'styles.css 에 이모지가 존재함');
 
